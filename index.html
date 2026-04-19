@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Age calculator app</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <form class="form-content" novalidate>
+        <div class="inputs-container">
+          <div class="input">
+            <label for="day" class="">Day</label>
+            <input
+              placeholder="DD"
+              id="day"
+              type="number"
+              name="day"
+              class=""
+            />
+            <p class="error-message day-p"></p>
+          </div>
+          <div class="input">
+            <label for="month">Month</label>
+            <input placeholder="MM" id="month" type="number" name="month" />
+            <p class="error-message month-p"></p>
+          </div>
+          <div class="input">
+            <label for="year">Year</label>
+            <input placeholder="YYYY" id="year" type="number" name="year" />
+            <p class="error-message year-p"></p>
+          </div>
+        </div>
+        <div class="devider">
+          <button type="submit" class="btn">
+            <img src="images/icon-arrow.svg" alt="arrow icon" />
+          </button>
+        </div>
+      </form>
+      <div class="calculation-container">
+        <p class="years"><span class="years-count">--</span>years</p>
+        <p class="mounths"><span class="mounths-count">--</span>months</p>
+        <p class="days"><span class="days-count">--</span>days</p>
+      </div>
+    </main>
+  </body>
+</html>
